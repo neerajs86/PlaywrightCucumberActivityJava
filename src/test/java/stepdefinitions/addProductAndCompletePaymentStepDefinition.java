@@ -13,6 +13,7 @@ public class addProductAndCompletePaymentStepDefinition {
  @Given("user clicks add to cart button")
  public void user_clicks_add_to_cart_button() {
   addToCartAndCompletePaymentPage.clickAddToCartButton();
+  System.out.println("Click Add to Cart button");
  }
 
  @Given("user navigate to cart page")
