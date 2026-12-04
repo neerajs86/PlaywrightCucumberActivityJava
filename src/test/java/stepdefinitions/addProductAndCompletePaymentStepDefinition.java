@@ -19,6 +19,7 @@ public class addProductAndCompletePaymentStepDefinition {
  @Given("user navigate to cart page")
  public void user_navigate_to_cart_page() {
   addToCartAndCompletePaymentPage.navigateToCartPage();
+  System.out.println("Navigate to cart page");
  }
 
  @Then("user clicks Checkout button to proceed")
