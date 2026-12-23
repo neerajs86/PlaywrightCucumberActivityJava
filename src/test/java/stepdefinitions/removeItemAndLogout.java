@@ -34,6 +34,6 @@ public class removeItemAndLogout{
         String loginText = removeItemAndLogoutPage.verifyLoginHeading();
         System.out.println("Login heading : " + loginText);
         Assert.assertEquals(loginText, "Log in");
-    Vem.out.println("verify user logs out successfully');
+    System.out.println("verify user logs out successfully');
     }
 }
