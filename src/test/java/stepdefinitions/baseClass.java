@@ -19,6 +19,7 @@ public class baseClass {
         return page;
     }
 
+   //Close the page. browser and context
     public static void tearDown() {
         if (page != null) page.close();
         if (page != null) browser.close();
