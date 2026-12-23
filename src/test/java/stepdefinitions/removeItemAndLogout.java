@@ -14,7 +14,7 @@ public class removeItemAndLogout{
     @When("user clicks order button")
     public void user_clicks_order_button() {
         removeItemAndLogoutPage.clickOrderButton();
-        System.out.println("Iser clicks order button");
+        System.out.println("User clicks order button");
     }
 
     @When("user clicks Delete button")
