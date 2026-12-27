@@ -22,7 +22,8 @@ public class LoginPage {
     public void enterPassword(String password) {
         baseClass.getPage().locator("#userPassword").fill(password);
     }
-
+    
+    //Click Login button
     public void clickLoginButton() {
         baseClass.getPage().locator("#login").click();;
     }
