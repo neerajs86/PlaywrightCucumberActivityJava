@@ -18,6 +18,7 @@ public class LoginPage {
         baseClass.getPage().locator("#userEmail").fill(email);
     }
 
+    //Enter password
     public void enterPassword(String password) {
         baseClass.getPage().locator("#userPassword").fill(password);
     }
