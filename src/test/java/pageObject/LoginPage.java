@@ -10,6 +10,7 @@ public class LoginPage {
     this.page = page;
     }
 
+    //Launch Application
     public void launchApplication(String url) {
         baseClass.getPage().navigate("https://rahulshettyacademy.com/client/#/auth/login");
     }
